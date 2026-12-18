@@ -235,3 +235,7 @@ var rutKey = s => String(s || '').replace(/[^0-9kK]/g, '').toUpperCase().replace
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
   render();
 })();
+
+
+// ---------- conductores externos de furgones y buses (18-12-2026): carga externos.js
+(function () { var s = document.createElement('script'); s.src = 'externos.js?v=1'; document.body.appendChild(s); })();
